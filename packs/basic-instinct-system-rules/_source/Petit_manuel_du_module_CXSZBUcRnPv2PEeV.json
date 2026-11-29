@@ -29,15 +29,55 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.371",
         "systemId": "custom-system-builder",
-        "systemVersion": "5.2.0",
-        "lastModifiedBy": null
+        "systemVersion": "6.1.2",
+        "lastModifiedBy": "RPgZBA25gLLGV1aD",
+        "createdTime": 1795987085590,
+        "modifiedTime": 1795987085590
       },
       "ownership": {
         "default": -1
       },
       "_key": "!journal.pages!CXSZBUcRnPv2PEeV.hKmbPvPfWlRUgD5W"
+    },
+    {
+      "sort": 200000,
+      "name": "Evolution v13 -> v14.0",
+      "type": "text",
+      "_id": "Eii3K9cp5hrtX0wL",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Le module v13 est compatible avec la v14. Toutefois, cette v14.0 a pris en compte les derniers intitulés des niveaux de caractéristiques.</p><p>Les changements concernent les niveaux supérieurs à 6.</p><p>Si vous avez déjà des personnages dans une précédente version, en tant que MJ, vous n'avez qu'à les reprendre dans les éléments de la fiche réservée à MJ.</p><p>La liste de référence est disponible dans le journal @UUID[JournalEntry.MkwKE4O2wmosorln.JournalEntryPage.tCaXqkhkSKmeUbEI#comment-utiliser-les-deux-tableaux,-les-outils-ultimes]{Comment utiliser les deux tableaux, les outils ultimes}</p><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "custom-system-builder",
+        "systemVersion": "6.1.2",
+        "createdTime": 1795987085590,
+        "modifiedTime": 1795987085590,
+        "lastModifiedBy": "RPgZBA25gLLGV1aD",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!CXSZBUcRnPv2PEeV.Eii3K9cp5hrtX0wL"
     }
   ],
   "categories": [],
@@ -46,16 +86,15 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "custom-system-builder",
-    "systemVersion": "5.2.0",
-    "createdTime": 1772814386698,
-    "modifiedTime": 1772814386698,
-    "lastModifiedBy": "2cTAYSrE6SlB5UuM"
+    "systemVersion": "6.1.2",
+    "createdTime": 1795987085590,
+    "modifiedTime": 1795987085590,
+    "lastModifiedBy": "RPgZBA25gLLGV1aD"
   },
   "ownership": {
-    "default": 0,
-    "2cTAYSrE6SlB5UuM": 3
+    "default": 0
   },
   "sort": 0,
   "_key": "!journal!CXSZBUcRnPv2PEeV"
